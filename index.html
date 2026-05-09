@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaGuard | Professional Pharmacy Consultant</title>
+    <meta name="description" content="AI-powered drug interaction and safety checker for pharmacists.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PharmaGuard</h1>
+            <p class="subtitle">ADVANCED PHARMACY SAFETY CONSULTANT</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="drugSearch" placeholder="Type drug name (e.g., Warfarin, Aspirin)..." autocomplete="off">
+                <div id="suggestions" class="suggestions"></div>
+            </div>
+
+            <div id="selectedChips" class="selected-chips">
+                <!-- Selected drugs will appear here -->
+            </div>
+        </section>
+
+        <main class="dashboard" id="mainDashboard" style="display: none;">
+            <!-- Interaction Card -->
+            <div class="card" id="interactionCard">
+                <h2>⚠️ Drug-Drug Interactions</h2>
+                <div id="interactionList" class="results-content">
+                    <p class="text-muted">Select two or more drugs to check interactions.</p>
+                </div>
+            </div>
+
+            <!-- Pregnancy & Lactation Card -->
+            <div class="card" id="safetyCard">
+                <h2>🤰 Maternal Safety</h2>
+                <div id="safetyList" class="results-content">
+                    <!-- Dynamic safety data -->
+                </div>
+            </div>
+
+            <!-- Disease Alerts Card -->
+            <div class="card" id="diseaseCard">
+                <h2>🏥 Disease Contraindications</h2>
+                <div id="diseaseList" class="results-content">
+                    <!-- Dynamic disease alerts -->
+                </div>
+            </div>
+        </main>
+
+        <div id="emptyState" style="text-align: center; margin-top: 4rem;">
+            <p class="text-muted">Start by searching and adding drugs to analyze safety profiles.</p>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
